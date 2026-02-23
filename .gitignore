@@ -1,0 +1,16 @@
+# Backend
+backend/target/
+
+# Frontend
+frontend/node_modules/
+
+# IntelliJ
+.idea/
+*.iml
+
+# Logs
+*.log
+
+# Sistema
+.DS_Store
+Thumbs.db
